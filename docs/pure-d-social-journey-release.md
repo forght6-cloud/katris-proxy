@@ -4,9 +4,12 @@
 
 - Branch: `feat/pure-d-social-journey`
 - Base branch: `main`
+- Final reviewed commit: `5667c9f16a362e0dcb4ce106eb71dca1fedfaca9`
 - Product: one responsive static web application
 - Framework migration: none
 - Production merge: not performed
+- Preview deployment: `dpl_AxHWRPciGFGH77paUMDFXEiFLEHg`
+- Preview status: `READY`
 
 ## Existing logic preserved
 
@@ -68,6 +71,9 @@ Changes made after review:
 
 - Removed page-level horizontal overflow caused by full-bleed pseudo-elements.
 - Brought mobile interactive targets to at least 44px.
+- Preserved the later cinematic entrance and site-wide image-motion system instead of replacing them with the earlier static baseline.
+- Translated the Kinetics reference into two restrained motion tokens: a short spring for controls and a smooth glide for card/media movement.
+- Added tactile press feedback, spring-settled filters and saved states, a weighted toast entrance, and 44px targets for remaining hero, video, saved, and footer actions.
 - Reduced the mobile headline scale so the primary action remains visible above persistent navigation.
 - Improved landmark names, form input types, grouping semantics, and status contrast.
 - Replaced the blocking third-party hero animation dependency with one finite native animation controller.
@@ -92,6 +98,24 @@ Changes made after review:
   - planner analysis with explicit provider states
   - assistant generation
   - one-video-at-a-time playback
+- Final protected-preview browser check:
+  - root cinematic landing loaded with no horizontal overflow
+  - Pure D app loaded with no horizontal overflow
+  - 23 app media nodes connected to the viewport-owned image-motion controller
+  - discovery save changed to `Saved` and produced the browser-local confirmation toast
+  - discovery-to-planner and discovery-to-assistant context transfer passed
+  - city filter reported `3 of 6 routes`
+  - Pexels video reached `readyState: 4`, remained muted, and changed to `Playing muted`
+  - no application-origin console warnings or errors
+
+## Files changed from main
+
+- Product shell and motion: `index.html`, `app.html`, `landing.css`, `landing.js`, `style.css`, `image-motion.js`, `hero-gsap.js`
+- Product logic: `features.js`, `script.js`
+- Live endpoint hardening: `api/ai/plan.ts`, `api/hotels/search.ts`
+- Contracts and workflow: `.github/workflows/feature-contract.yml`, `tests/*.test.mjs`
+- Documentation: `docs/pure-d-social-journey-phase-0-map.md`, this release record
+- Removed superseded overrides: `features.css`, `taste-pass.css`
 
 ## Remaining risks
 
