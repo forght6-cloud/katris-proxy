@@ -539,7 +539,7 @@ main > section,
 
 .story-overlay button {
   justify-self: start;
-  min-height: 40px;
+  min-height: 44px;
   padding: 0;
   border: 0;
   background: transparent;
@@ -973,7 +973,7 @@ main > section,
   right: 14px;
   bottom: 14px;
   min-width: 62px;
-  min-height: 38px;
+  min-height: 44px;
   padding: 0 14px;
   border: 1px solid rgba(255, 255, 255, 0.76);
   border-radius: 999px;
@@ -984,7 +984,7 @@ main > section,
   font-size: 0.78rem;
   font-weight: 800;
   transform: none;
-  transition: background-color 160ms ease, transform 160ms ease, opacity 160ms ease;
+  transition: background-color 180ms ease, transform 340ms var(--motion-spring), opacity 180ms ease;
 }
 
 .video-play-button:hover {
@@ -1608,7 +1608,7 @@ video[data-image-motion="ready"].is-image-motion-active {
 
 .saved-card button,
 .followed-topic-list button {
-  min-height: 36px;
+  min-height: 44px;
   padding: 0 10px;
   border: 1px solid var(--line);
   border-radius: 9px;
@@ -2588,6 +2588,12 @@ video[data-image-motion="ready"].is-image-motion-active {
   display: grid;
   align-content: start;
   gap: 10px;
+}
+
+.site-footer nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
 }
 
 .mobile-nav {
